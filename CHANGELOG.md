@@ -5,6 +5,14 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.3.4](https://github.com/City-of-Helsinki/geo-search/compare/geo-search-v2.3.3...geo-search-v2.3.4) (2026-12-26)
+
+
+### Dependencies
+
+* Bump django from 6.1.1 to 6.1.4 ([e09ad8b](https://github.com/City-of-Helsinki/geo-search/commit/e09ad8b82d95890f4ada84e4602bed83cf3198e5))
+* Bump filelock from 4.2.1 to 4.3.0 ([fef5051](https://github.com/City-of-Helsinki/geo-search/commit/fef5051f105dd4f0457993cfb61e9ae1024cdcc1))
+
 ## [2.3.3](https://github.com/City-of-Helsinki/geo-search/compare/geo-search-v2.3.2...geo-search-v2.3.3) (2026-10-26)
 
 
